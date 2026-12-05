@@ -20,3 +20,4 @@ Aptitude Score: 90/100
 Mentor: Dr. R. Verma
 Phone: +91-9876543210
 Email: ananya.sharma@college.edu
+Profile Verified: Yes
