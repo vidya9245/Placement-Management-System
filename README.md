@@ -1,3 +1,3 @@
 # College Placement Management System
-End-to-end platform for managing student profiles, company job postings, and placement applications.
+Active Module Update: Student Profile Management & Resume Tracking Enabled
 Team: Student Module | Company Module | Placement Module
