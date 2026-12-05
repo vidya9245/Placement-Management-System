@@ -1,0 +1,3 @@
+Notification Service:
+- Email alert on student placement application submission
+- Shortlist & interview schedule SMS reminder
