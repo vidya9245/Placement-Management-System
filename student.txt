@@ -1,0 +1,22 @@
+Student ID: STU101
+Name: Ananya Sharma
+Department: Computer Science
+Semester: 7
+CGPA: 8.6
+Backlogs: 0
+Attendance: 92%
+Graduation Year: 2027
+Batch: A1
+Section: CSE-B
+Advisor: Prof. K. Nair
+Eligibility Status: Pending
+Preferred Domain: Software Engineering
+Skills: Python, Java, SQL
+Resume Status: Uploaded
+Mock Interview: Scheduled
+Internship Completed: Yes
+Coding Score: 88/100
+Aptitude Score: 90/100
+Mentor: Dr. R. Verma
+Phone: +91-9876543210
+Email: ananya.sharma@college.edu
