@@ -9,7 +9,7 @@ Graduation Year: 2027
 Batch: A1
 Section: CSE-B
 Advisor: Prof. K. Nair
-Eligibility Status: Pending
+Eligibility Status: Eligible
 Preferred Domain: Software Engineering
 Skills: Python, Java, SQL
 Resume Status: Uploaded
