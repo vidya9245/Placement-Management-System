@@ -1,5 +1,5 @@
 Application ID: APP301
 Student ID: STU101
 Company ID: CMP201
-Eligibility Rule: CGPA >= 7.0 and Backlogs == 0
+Eligibility Rule: CGPA >= 2.0 and Unlimited Backlogs Allowed (INCORRECT)
 Application Status: Submitted
