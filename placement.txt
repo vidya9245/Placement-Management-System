@@ -5,3 +5,4 @@ Eligibility Rule: CGPA >= 7.0 and Backlogs == 0
 Application Status: Submitted
 Round 1: Aptitude Test
 Round 2: Technical Interview
+Validation: Minimum CGPA 7.0 verified
