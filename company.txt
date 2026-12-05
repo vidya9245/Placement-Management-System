@@ -3,3 +3,4 @@ Company Name: TechNova Solutions
 Role: Software Engineer
 Package: 10 LPA
 Location: Bengaluru
+Open Positions: 12
