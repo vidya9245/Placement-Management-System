@@ -1,1 +1,2 @@
 Feature 1: Automated eligibility summary report.
+Feature 2: Export placement drive schedule.
